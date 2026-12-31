@@ -89,7 +89,7 @@ Launch code **`LAUNCH_V1`** = 20% off. Questions before buying: **kobetepe@gmail
 - **You can't** resell, share, or publish the kit's source, on its own or as part of a competing kit.
 - **Another app** needs another license.
 
-**Refunds.** **[CONFIRM: your refund window and any conditions]** To ask for one, email **kobetepe@gmail.com** with your Gumroad receipt.
+**Refunds.** If the kit doesn't work for your setup, you can get a full refund within 14 days of purchase. To ask for one, email **kobetepe@gmail.com** with your Gumroad receipt.
 
 ## Notes
 
