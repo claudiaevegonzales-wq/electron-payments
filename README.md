@@ -53,8 +53,8 @@ What your customer does: pays on your site, gets a key by email, pastes it into 
 
 | | You need |
 |---|---|
-| **Your app** | Electron, with access to the main process. **[CONFIRM: oldest Electron version tested]** |
-| **Your server** | Node.js on any host with a public HTTPS address. **[CONFIRM: oldest Node version tested]** |
+| **Your app** | Electron, with access to the main process. |
+| **Your server** | Node.js on any host with a public HTTPS address. |
 | **Payments** | An account with Stripe, Lemon Squeezy, Paddle, or Gumroad |
 | **Email** | A way to email keys to buyers, unless your provider does it for you |
 | **Mac App Store chapter only** | An Apple Developer Program membership |
