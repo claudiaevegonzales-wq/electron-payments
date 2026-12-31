@@ -85,9 +85,9 @@ Launch code **`LAUNCH_V1`** = 20% off. Questions before buying: **kobetepe@gmail
 
 **License.** One purchase is a commercial license for one app, with free updates for v1.
 
-- **You can** use and modify the code in that app, and sell the app. **[CONFIRM]**
-- **You can't** resell, share, or publish the kit's source, on its own or as part of a competing kit. **[CONFIRM]**
-- **Another app** needs another license. **[CONFIRM]**
+- **You can** use and modify the code in that app, and sell the app.
+- **You can't** resell, share, or publish the kit's source, on its own or as part of a competing kit.
+- **Another app** needs another license.
 
 **Refunds.** **[CONFIRM: your refund window and any conditions]** To ask for one, email **kobetepe@gmail.com** with your Gumroad receipt.
 
